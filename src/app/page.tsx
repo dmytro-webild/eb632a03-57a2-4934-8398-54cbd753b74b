@@ -78,7 +78,7 @@ export default function LandingPage() {
         {
           id: "hero-slide-5",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-cozy-room-with-beautiful-cup_169016-2283.jpg",          imageAlt: "بخور يشتعل في أجواء روحانية"},
         {
-          id: "hero-slide-6",          imageSrc: "http://img.b2bpic.net/free-photo/muslim-men-reading-quran-ramadan_53876-15259.jpg",          imageAlt: "يد تحمل مصحفاً مفتوحاً"},
+          id: "hero-slide-6",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ES5CkLaxyWMvljveshLqEPTv9Z/uploaded-1780614030837-2uakbjae.jpg",          imageAlt: "يد تحمل مصحفاً مفتوحاً"},
       ]}
       autoPlay={true}
       autoPlayInterval={5000}
@@ -99,7 +99,7 @@ export default function LandingPage() {
         {
           title: "الخبرة في العلاج الشرعي",          description: "نمتلك سنوات من الخبرة في تشخيص وعلاج مختلف الحالات الروحية بمنهجية شرعية وصحيحة."},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/waist-up-portrait-calm-middle-aged-doctor-with-file-folder-his-hand-staring-front-him_259150-57830.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ES5CkLaxyWMvljveshLqEPTv9Z/uploaded-1780614030837-2uakbjae.jpg"
       imageAlt="صورة للشيخ يوسف آيت صالح"
       mediaAnimation="slide-up"
     />
@@ -155,19 +155,19 @@ export default function LandingPage() {
       testimonials={[
         {
           id: "t1",          name: "فاطمة الزهراء",          handle: "@fatima_z",          testimonial: "بفضل الله ثم الشيخ يوسف، تخلصت من أرق وسواس كان يؤرقني. أنصح به بشدة لكل من يبحث عن الشفاء الروحي.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-woman-with-hijab-winking_23-2148262878.jpg",          imageAlt: "صورة عميلة سعيدة"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ES5CkLaxyWMvljveshLqEPTv9Z/uploaded-1780614030837-2uakbjae.jpg",          imageAlt: "صورة عميلة سعيدة"},
         {
           id: "t2",          name: "محمد الأمين",          handle: "@mohamed_a",          testimonial: "كانت تجربتي ممتازة. الشيخ يوسف محترف وملتزم بمنهج القرآن والسنة. شعرت براحة نفسية بعد الجلسات.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-smiling-handsome-bearded-african-american-businessman-brown-classic-jacket-isolated-dark-background_613910-17763.jpg",          imageAlt: "صورة عميل مرتاح"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ES5CkLaxyWMvljveshLqEPTv9Z/uploaded-1780614030837-2uakbjae.jpg",          imageAlt: "صورة عميل مرتاح"},
         {
           id: "t3",          name: "سارة العلوي",          handle: "@sara_a",          testimonial: "ساعدني الشيخ في التخلص من الحسد الذي أثر على حياتي بشكل كبير. أسأل الله أن يجزيه خيراً.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/blonde-lady-pink-sweatshirt-makes-terrified-scared-face-hoodie_114579-27002.jpg",          imageAlt: "صورة عميلة راضية"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ES5CkLaxyWMvljveshLqEPTv9Z/uploaded-1780614030837-2uakbjae.jpg",          imageAlt: "صورة عميلة راضية"},
         {
           id: "t4",          name: "علي بن عبد الله",          handle: "@ali_b",          testimonial: "الاحترافية والسرية هي ما يميز الشيخ يوسف. أوصي بخدماته لكل من يحتاج إلى علاج روحي موثوق.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/stylish-kuwaiti-man-trench-coat_627829-5600.jpg",          imageAlt: "صورة عميل يثق بالخدمة"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ES5CkLaxyWMvljveshLqEPTv9Z/uploaded-1780614030837-2uakbjae.jpg",          imageAlt: "صورة عميل يثق بالخدمة"},
         {
           id: "t5",          name: "عائلة بن يوسف",          handle: "@bnyousef_f",          testimonial: "أعاد الشيخ يوسف السكينة والطمأنينة لعائلتنا بعد فترة عصيبة. نعم المعالج ونعم الناصح.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/people-celebrating-ramadan-together_23-2151404382.jpg",          imageAlt: "صورة عائلة سعيدة"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ES5CkLaxyWMvljveshLqEPTv9Z/uploaded-1780614030837-2uakbjae.jpg",          imageAlt: "صورة عائلة سعيدة"},
       ]}
       showRating={true}
       title="ماذا يقول عملاؤنا"
