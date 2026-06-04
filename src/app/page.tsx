@@ -50,7 +50,7 @@ export default function LandingPage() {
       logoAlt="شعار يوسف آيت صالح"
       brandName="يوسف آيت صالح"
       button={{
-        text: "احجز موعدا",        href: "#contact"}}
+        text: "احجز موعدا",          href: "#contact"}}
     />
   </div>
 
@@ -99,8 +99,8 @@ export default function LandingPage() {
         {
           title: "الخبرة في العلاج الشرعي",          description: "نمتلك سنوات من الخبرة في تشخيص وعلاج مختلف الحالات الروحية بمنهجية شرعية وصحيحة."},
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ES5CkLaxyWMvljveshLqEPTv9Z/uploaded-1780614030837-2uakbjae.jpg?_wi=2"
-      imageAlt="صورة للشيخ يوسف آيت صالح"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ES5CkLaxyWMvljveshLqEPTv9Z/uploaded-1780614211482-1qm2zedy.jpg"
+      imageAlt="صورة يد تحمل سبحة"
       mediaAnimation="slide-up"
     />
   </div>
